@@ -1,11 +1,13 @@
-# Organization and community resources
+# AFG community resources
 
-Start here for AFG’s introduction, contribution workflow, conduct expectations, and security reporting. The organization profile lives in [profile/README.md](profile/README.md).
+The [organization profile](profile/README.md) introduces Agentic Federation Global, its research and opportunities to collaborate.
 
-Agentic Federation Global (AFG) is an international open standards initiative initially sponsored by Dariyo Technologies LLC. Repository materials are preliminary. Licensing is pending founder approval.
+## Where to contribute
 
-## Working in this repository
+Use [whitepaper](https://github.com/agentic-federation-global/whitepaper) for citation corrections, [governance](https://github.com/agentic-federation-global/governance) for participation proposals and this repository for changes to shared community guidance. Include the affected page, proposed wording and a public source where applicable.
 
-- Read [Contributing](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md).
-- Use [Security](SECURITY.md) to handle potential vulnerabilities privately.
-- Follow the [documentation and versioning conventions](docs/CONVENTIONS.md).
+## Participation
+
+[Research & Publications](https://agenticfederation.org/research) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [Documentation conventions](docs/CONVENTIONS.md)
+
+Use the proposal form for public feedback. Keep sensitive information out of issues and pull requests. Repository licensing remains pending founder approval.
